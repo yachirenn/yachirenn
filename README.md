@@ -7,9 +7,7 @@
 <table width="100%">
   <tr>
     <td width="24%" align="center" valign="middle">
-      <div>
-        <img width="100%" src="./assets/mas-evan-job.gif" alt="Animated banner" />
-      </div>
+      <img width="100%" src="./assets/mas-evan-job.gif" alt="Animated banner" />
     </td>
     <td width="52%" align="center" valign="middle">
       <h1>こんにちは！👋</h1>
@@ -33,7 +31,7 @@
       </p>
     </td>
     <td width="24%" align="center" valign="middle">
-      <img src="./assets/character-right.gif" width="150" alt="Right character" />
+      <img width="100%" src="./assets/waterfall-pixel-art.gif" alt="Animated banner" />
     </td>
   </tr>
 </table>
