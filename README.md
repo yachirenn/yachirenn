@@ -8,7 +8,7 @@
   <tr>
     <td width="24%" align="center" valign="middle">
       <div>
-        <img width="100%" src="./assets/banner.gif" alt="Animated banner" />
+        <img width="100%" src="./assets/mas-evan-job.gif" alt="Animated banner" />
       </div>
     </td>
     <td width="52%" align="center" valign="middle">
