@@ -144,27 +144,48 @@
 
 <br />
 
-<!-- GitHub Statistics -->
-<h3>📊 GitHub Statistics</h3>
+<!-- GitHub Statistics & Dashboard (Bento UI) -->
+<h3>📊 GitHub Activity &amp; Dashboard</h3>
 
+<!-- Full-width Contribution Activity Graph -->
 <p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=yachirenn&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github&amp;include_all_commits=true" alt="GitHub stats for yachirenn" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yachirenn&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Most used languages for yachirenn" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yachirenn&amp;bg_color=1A1B26&amp;color=C0CAF5&amp;line=7AA2F7&amp;point=BB9AF7&amp;area=true&amp;area_color=24283B&amp;hide_border=true" alt="yachirenn Contribution Activity Graph" />
 </p>
 
-<p align="center">
-  <img width="68%" src="https://streak-stats.demolab.com?user=yachirenn&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak for yachirenn" />
-</p>
+<!-- 3-Column Summary Cards Grid -->
+<table width="100%">
+  <tr>
+    <td width="33.3%" align="center">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yachirenn&amp;theme=tokyonight" alt="Stats summary" />
+    </td>
+    <td width="33.3%" align="center">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yachirenn&amp;theme=tokyonight" alt="Most commit language" />
+    </td>
+    <td width="33.3%" align="center">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yachirenn&amp;theme=tokyonight&amp;utcOffset=7" alt="Productive time" />
+    </td>
+  </tr>
+</table>
 
+<!-- Collapsible Wrapped & Trophies -->
 <details>
-  <summary><b>🎁 GitHub Wrapped — もっと見る</b></summary>
+  <summary><b>🏆 GitHub Wrapped &amp; Trophies — もっと見る</b></summary>
   <br />
   <p align="center">
-    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yachirenn&amp;theme=tokyonight" alt="GitHub profile summary for yachirenn" />
+    <img width="100%" src="https://github-profile-trophy.vercel.app/?username=yachirenn&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=6&amp;row=1&amp;column=6" alt="GitHub Trophies" />
   </p>
+  <table width="100%">
+    <tr>
+      <td width="50%" align="center">
+        <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yachirenn&amp;theme=tokyonight" alt="Profile details" />
+      </td>
+      <td width="50%" align="center">
+        <img width="100%" src="https://streak-stats.demolab.com?user=yachirenn&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak" />
+      </td>
+    </tr>
+  </table>
   <p align="center">
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yachirenn&amp;theme=tokyonight" alt="Repositories per language for yachirenn" />
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yachirenn&amp;theme=tokyonight&amp;utcOffset=7" alt="Productive time for yachirenn" />
+    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yachirenn&amp;theme=tokyonight" alt="Repositories per language" />
   </p>
 </details>
 
