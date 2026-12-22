@@ -157,7 +157,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yachirenn&amp;bg_color=1A1B26&amp;color=C0CAF5&amp;line=7AA2F7&amp;point=BB9AF7&amp;area=true&amp;area_color=24283B&amp;hide_border=true" alt="yachirenn Activity Graph" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yachirenn&amp;theme=tokyonight" alt="yachirenn Profile Summary &amp; Contribution Graph" />
 </p>
 
 <br />
