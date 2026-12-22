@@ -7,7 +7,9 @@
 <table width="100%">
   <tr>
     <td width="24%" align="center" valign="middle">
-      <img src="./assets/character-left.gif" width="150" alt="Left character" />
+      <div>
+        <img width="100%" src="./assets/banner.gif" alt="Animated banner" />
+      </div>
     </td>
     <td width="52%" align="center" valign="middle">
       <h1>こんにちは！👋</h1>
