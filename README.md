@@ -144,50 +144,26 @@
 
 <br />
 
-<!-- GitHub Statistics & Dashboard (Bento UI) -->
-<h3>📊 GitHub Activity &amp; Dashboard</h3>
+<!-- GitHub Statistics (Self-Hosted SVG Style) -->
+<h3>📊 GitHub Statistics</h3>
 
-<!-- Full-width Contribution Activity Graph -->
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yachirenn&amp;bg_color=1A1B26&amp;color=C0CAF5&amp;line=7AA2F7&amp;point=BB9AF7&amp;area=true&amp;area_color=24283B&amp;hide_border=true" alt="yachirenn Contribution Activity Graph" />
+  <img height="165" src="https://raw.githubusercontent.com/yachirenn/github-stats/generated/overview.svg#gh-dark-mode-only" alt="yachirenn GitHub Overview" />
+  <img height="165" src="https://streak-stats.demolab.com?user=yachirenn&amp;mode=weekly&amp;theme=tokyonight&amp;hide_border=true" alt="yachirenn Weekly Streak" />
 </p>
 
-<!-- 3-Column Summary Cards Grid -->
-<table width="100%">
-  <tr>
-    <td width="33.3%" align="center">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yachirenn&amp;theme=tokyonight" alt="Stats summary" />
-    </td>
-    <td width="33.3%" align="center">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yachirenn&amp;theme=tokyonight" alt="Most commit language" />
-    </td>
-    <td width="33.3%" align="center">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yachirenn&amp;theme=tokyonight&amp;utcOffset=7" alt="Productive time" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img height="165" src="https://raw.githubusercontent.com/yachirenn/github-stats/generated/languages.svg#gh-dark-mode-only" alt="yachirenn Most Used Languages" />
+</p>
 
-<!-- Collapsible Wrapped & Trophies -->
-<details>
-  <summary><b>🏆 GitHub Wrapped &amp; Trophies — もっと見る</b></summary>
-  <br />
-  <p align="center">
-    <img width="100%" src="https://github-profile-trophy.vercel.app/?username=yachirenn&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=6&amp;row=1&amp;column=6" alt="GitHub Trophies" />
-  </p>
-  <table width="100%">
-    <tr>
-      <td width="50%" align="center">
-        <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yachirenn&amp;theme=tokyonight" alt="Profile details" />
-      </td>
-      <td width="50%" align="center">
-        <img width="100%" src="https://streak-stats.demolab.com?user=yachirenn&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak" />
-      </td>
-    </tr>
-  </table>
-  <p align="center">
-    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yachirenn&amp;theme=tokyonight" alt="Repositories per language" />
-  </p>
-</details>
+<!-- Pacman Contribution Graph (Light / Dark otomatis) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yachirenn/yachirenn/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yachirenn/yachirenn/output/pacman-contribution-graph.svg" />
+    <img width="100%" alt="pacman contribution graph" src="https://raw.githubusercontent.com/yachirenn/yachirenn/output/pacman-contribution-graph.svg" />
+  </picture>
+</p>
 
 <br />
 
