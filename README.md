@@ -148,21 +148,16 @@
 <h3>📊 GitHub Statistics</h3>
 
 <p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/yachirenn/github-stats/generated/overview.svg#gh-dark-mode-only" alt="yachirenn GitHub Overview" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=yachirenn&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github&amp;include_all_commits=true" alt="yachirenn GitHub Overview" />
   <img height="165" src="https://streak-stats.demolab.com?user=yachirenn&amp;mode=weekly&amp;theme=tokyonight&amp;hide_border=true" alt="yachirenn Weekly Streak" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/yachirenn/github-stats/generated/languages.svg#gh-dark-mode-only" alt="yachirenn Most Used Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yachirenn&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="yachirenn Most Used Languages" />
 </p>
 
-<!-- Pacman Contribution Graph (Light / Dark otomatis) -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yachirenn/yachirenn/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yachirenn/yachirenn/output/pacman-contribution-graph.svg" />
-    <img width="100%" alt="pacman contribution graph" src="https://raw.githubusercontent.com/yachirenn/yachirenn/output/pacman-contribution-graph.svg" />
-  </picture>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yachirenn&amp;bg_color=1A1B26&amp;color=C0CAF5&amp;line=7AA2F7&amp;point=BB9AF7&amp;area=true&amp;area_color=24283B&amp;hide_border=true" alt="yachirenn Activity Graph" />
 </p>
 
 <br />
