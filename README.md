@@ -1,83 +1,161 @@
-<!-- Header -->
-<table>
+<!-- Banner Header -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1A1B26,50:24283B,100:7AA2F7&amp;height=120&amp;section=header&amp;animation=fadeIn" alt="Header wave" />
+</div>
+
+<!-- Hero Section -->
+<table width="100%">
   <tr>
-    <td width="25%" align="center" valign="middle">
-      <img src="./assets/character-left.gif" width="160" alt="Left character" />
+    <td width="24%" align="center" valign="middle">
+      <img src="./assets/character-left.gif" width="150" alt="Left character" />
     </td>
-    <td width="50%" align="center" valign="middle">
-      <h2>こんにちは！👋</h2>
-      <h3>Rendy Sulistyawan</h3>
-      <b>ソフトウェア開発者</b>
+    <td width="52%" align="center" valign="middle">
+      <h1>こんにちは！👋</h1>
+      <h3>Rendy Sulistyawan &nbsp;·&nbsp; <code>@yachirenn</code></h3>
+      <p>
+        <b>ソフトウェア開発者</b><br />
+        <sub>Software Developer · Web Engineering &amp; AI Agents · Indonesia 🇮🇩</sub>
+      </p>
+      <a href="https://github.com/yachirenn">
+        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=14&amp;duration=2600&amp;pause=1000&amp;color=7AA2F7&amp;center=true&amp;vCenter=true&amp;width=410&amp;lines=%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A2%E3%82%92%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AB%E5%A4%89%E3%81%88%E3%82%8B%E3%80%82;Building+web+apps+%26+AI+developer+tools.;Learn.+Build.+Improve.+Repeat." alt="Typing SVG" />
+      </a>
       <br />
-      <sub>Software Developer · Web &amp; AI Enthusiast</sub>
-      <br /><br />
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=15&amp;duration=2800&amp;pause=900&amp;color=7AA2F7&amp;center=true&amp;vCenter=true&amp;width=420&amp;lines=アイデアをコードに変える。;Building+web+apps+%26+AI+tools.;Learn.+Build.+Improve.+Repeat." alt="Typing SVG" />
+      <p align="center">
+        <a href="https://mybasic-portfolio.vercel.app/">
+          <img src="https://img.shields.io/badge/Portfolio-7AA2F7?style=for-the-badge&amp;logo=vercel&amp;logoColor=1A1B26" alt="Portfolio" />
+        </a>
+        <a href="https://github.com/yachirenn">
+          <img src="https://img.shields.io/badge/GitHub-yachirenn-24283B?style=for-the-badge&amp;logo=github&amp;logoColor=C0CAF5" alt="GitHub" />
+        </a>
+        <img src="https://img.shields.io/badge/Status-Open%20to%20Build-9ECE6A?style=for-the-badge&amp;logoColor=1A1B26" alt="Status" />
+      </p>
     </td>
-    <td width="25%" align="center" valign="middle">
-      <img src="./assets/character-right.gif" width="160" alt="Right character" />
+    <td width="24%" align="center" valign="middle">
+      <img src="./assets/character-right.gif" width="150" alt="Right character" />
     </td>
   </tr>
 </table>
+
+<br />
+
+<!-- About Me + Currently -->
+<table width="100%">
+  <tr>
+    <td width="58%" valign="top">
+      <h3>👋 自己紹介 &nbsp;|&nbsp; About Me</h3>
+      <p>
+        こんにちは！<b>Rendy Sulistyawan</b>です。Web開発を中心に、<b>Laravel</b>や<b>React</b>を使ったアプリケーション、<b>AIエージェント</b>、開発者向けツールを開発しています。
+      </p>
+      <p>
+        アイデアを実用的で価値のあるデジタルプロダクトに変えることが好きで、実際にプロジェクトを作りながら新しい技術を学んでいます。
+      </p>
+      <p><code>Learn. Build. Improve. Repeat.</code></p>
+    </td>
+    <td width="42%" valign="top">
+      <h3>🌱 現在の目標 &nbsp;|&nbsp; Focus</h3>
+      <ul>
+        <li>💻 Web開発とクリーンな設計・アーキテクチャ</li>
+        <li>🤖 AIエージェントと開発者向けツールの探求</li>
+        <li>🧪 実プロジェクトを通じた新技術の検証</li>
+        <li>🌏 インドネシア在住 · 日本語と日本文化に関心</li>
+        <li>🤝 OSSや個人開発で継続的に成長中</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- Featured Projects (2x2 Grid) -->
+<h3>🚀 注目のプロジェクト &nbsp;|&nbsp; Featured Projects</h3>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚡ Terax AI Renn <img src="https://img.shields.io/badge/Fork-24283B?style=flat-square&amp;labelColor=24283B&amp;color=7AA2F7" alt="Fork" align="absmiddle" /></h4>
+      <p>軽量なAIネイティブ・ターミナルエミュレーター（ADE）。</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-1A1B26?style=flat-square&amp;logo=rust&amp;logoColor=CE422B" alt="Rust" />
+        <img src="https://img.shields.io/badge/Tauri-1A1B26?style=flat-square&amp;logo=tauri&amp;logoColor=24C8D8" alt="Tauri" />
+        <img src="https://img.shields.io/badge/React-1A1B26?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-1A1B26?style=flat-square&amp;logo=typescript&amp;logoColor=3178C6" alt="TypeScript" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤖 Agents Agency <img src="https://img.shields.io/badge/Fork-24283B?style=flat-square&amp;labelColor=24283B&amp;color=BB9AF7" alt="Fork" align="absmiddle" /></h4>
+      <p>さまざまなワークフローに対応する専門AIエージェントのコレクション。</p>
+      <p>
+        <img src="https://img.shields.io/badge/AI%20Agents-1A1B26?style=flat-square&amp;logo=openai&amp;logoColor=9ECE6A" alt="AI Agents" />
+        <img src="https://img.shields.io/badge/Workflows-1A1B26?style=flat-square&amp;logo=githubactions&amp;logoColor=7AA2F7" alt="Workflows" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🏫 Pixeldev</h4>
+      <p>Teaching Factoryプロジェクトとして開発した、TKIP-KB向け学校Webサイト。</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-1A1B26?style=flat-square&amp;logo=nextdotjs&amp;logoColor=C0CAF5" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-1A1B26?style=flat-square&amp;logo=typescript&amp;logoColor=3178C6" alt="TypeScript" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🪐 Astro WebApp</h4>
+      <p>Astroの学習と実験のために構築したモダンなWebアプリケーション。</p>
+      <p>
+        <img src="https://img.shields.io/badge/Astro-1A1B26?style=flat-square&amp;logo=astro&amp;logoColor=FF5D01" alt="Astro" />
+        <img src="https://img.shields.io/badge/TypeScript-1A1B26?style=flat-square&amp;logo=typescript&amp;logoColor=3178C6" alt="TypeScript" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- Tech Stack -->
+<h3>🛠️ 技術スタック &nbsp;|&nbsp; Tech Stack</h3>
+
+<table width="100%">
+  <tr>
+    <td width="28%" align="center"><b>Languages</b></td>
+    <td width="72%" align="center">
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=ts,js,php,python,rust,html,css&amp;theme=dark" alt="Languages" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frameworks &amp; UI</b></td>
+    <td align="center">
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=react,nextjs,astro,laravel,tauri,tailwind&amp;theme=dark" alt="Frameworks and Libraries" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools &amp; Platforms</b></td>
+    <td align="center">
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,mysql,figma,vercel&amp;theme=dark" alt="Tools and Platforms" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- GitHub Statistics -->
+<h3>📊 GitHub Statistics</h3>
+
 <p align="center">
-  <a href="https://mybasic-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/yachirenn">
-    <img src="https://img.shields.io/badge/GitHub-yachirenn-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  </a>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=yachirenn&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github&amp;include_all_commits=true" alt="GitHub stats for yachirenn" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yachirenn&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Most used languages for yachirenn" />
 </p>
 
-👋 自己紹介 | About Me
-こんにちは！Rendy Sulistyawanです。Web開発を中心に、LaravelやReactを使ったアプリケーション、AIエージェント、開発者向けツールを開発しています。
-アイデアを実用的で価値のあるデジタルプロダクトに変えることが好きで、実際にプロジェクトを作りながら新しい技術を学んでいます。
-Learn. Build. Improve. Repeat.
-💻 Web Development &amp; Software Engineering
-🤖 Artificial Intelligence &amp; AI Agents
-🧪 Exploring new technologies through real-world projects
-🌏 Based in Indonesia · Interested in Japanese language &amp; culture
-🎯 Always curious, always building something new
-
-🚀 注目のプロジェクト | Featured Projects
-Project
-Description
-Stack
-Terax AI Renn fork
-軽量なAIネイティブ・ターミナルエミュレーター（ADE）。
-Rust · Tauri · React · TypeScript
-Agents Agency fork
-さまざまなワークフローに対応する専門AIエージェントのコレクション。
-AI Agents · Workflows
-Pixeldev
-Teaching Factoryプロジェクトとして開発した、TKIP-KB向け学校Webサイト。
-Next.js · TypeScript
-Astro WebApp exploration
-Astroの学習と実験のために構築したWebアプリケーション。
-Astro · TypeScript
-
-🛠️ 技術スタック | Tech Stack
-<div align="center">
-Languages
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=ts,js,php,python,rust,html,css" alt="TypeScript, JavaScript, PHP, Python, Rust, HTML, CSS" />
-</a>
-Frameworks &amp; Libraries
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,astro,laravel,tauri,tailwindcss" alt="React, Next.js, Astro, Laravel, Tauri, Tailwind CSS" />
-</a>
-Tools &amp; Platforms
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,mysql,figma,vercel" alt="Git, GitHub, VS Code, Docker, Linux, MySQL, Figma, Vercel" />
-</a>
-</div>
-
-📊 GitHub Statistics
 <p align="center">
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=yachirenn&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github&amp;include_all_commits=true" alt="GitHub stats for yachirenn" />
-  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yachirenn&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Most used languages for yachirenn" />
+  <img width="68%" src="https://streak-stats.demolab.com?user=yachirenn&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak for yachirenn" />
 </p>
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=yachirenn&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak for yachirenn" />
-</p>
+
 <details>
   <summary><b>🎁 GitHub Wrapped — もっと見る</b></summary>
   <br />
@@ -90,22 +168,26 @@ Tools &amp; Platforms
   </p>
 </details>
 
-🌱 現在の目標 | Currently
-より良いソフトウェアを設計・開発すること。
-Webアプリケーションの設計とアーキテクチャを深く学ぶこと。
-AIエージェントとAIを活用した開発ツールを探求すること。
-オープンソースや個人プロジェクトを通じて成長すること。
+<br />
 
-🤝 Let's Connect
-新しいアイデア、技術、プロジェクトについて話しましょう！
-<p align="center">
-  <a href="https://mybasic-portfolio.vercel.app/">Portfolio</a>
-  ·
-  <a href="https://github.com/yachirenn">GitHub</a>
-</p>
-<p align="center">
-  <i>「コードでアイデアを形にし、技術で可能性を広げる。」</i>
-</p>
-<p align="center">
-  ⭐ Thank you for visiting my profile! ⭐
-</p>
+<!-- Footer Connect -->
+<div align="center">
+  <h3>🤝 Let's Connect</h3>
+  <p>新しいアイデア、技術、プロジェクトについて話しましょう！</p>
+  <p>
+    <a href="https://mybasic-portfolio.vercel.app/">
+      <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-7AA2F7?style=flat-square&amp;logo=vercel&amp;logoColor=1A1B26" alt="Portfolio" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/yachirenn">
+      <img src="https://img.shields.io/badge/GitHub-yachirenn-24283B?style=flat-square&amp;logo=github&amp;logoColor=C0CAF5" alt="GitHub" />
+    </a>
+  </p>
+  <p><i>「コードでアイデアを形にし、技術で可能性を広げる。」</i></p>
+  <sub>⭐ Thank you for visiting my profile! ⭐</sub>
+</div>
+
+<!-- Banner Footer -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7AA2F7,50:24283B,100:1A1B26&amp;height=90&amp;section=footer" alt="Footer wave" />
+</div>
